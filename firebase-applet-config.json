@@ -1,11 +1,11 @@
 {
-  "projectId": "sapient-resource-z4flp",
-  "appId": "1:1078725657156:web:17ea82dc363014cce9b211",
-  "apiKey": "AIzaSyDANlqLzK6uCe-cgbVLt80WFQaet-rdDvk",
-  "authDomain": "sapient-resource-z4flp.firebaseapp.com",
-  "storageBucket": "sapient-resource-z4flp.firebasestorage.app",
-  "messagingSenderId": "1078725657156",
+  "projectId": "Your projectId",
+  "appId": "Your appId",
+  "apiKey": "Your apiKey",
+  "authDomain": "Your authDomain",
+  "storageBucket": "Your storageBucket",
+  "messagingSenderId": "Your messagingSenderId",
   "measurementId": "",
-  "oAuthClientId": "1078725657156-uamvo9tv1fi8a0jmeaeuok2itdj5lsaa.apps.googleusercontent.com",
+  "oAuthClientId": "Your oAuthClientId",
   "recaptchaSiteKey": ""
 }
