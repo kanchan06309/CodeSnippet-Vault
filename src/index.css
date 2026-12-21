@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-obsidian: #0B0E14;
+  --color-surface: #111620;
+  --color-surface-elevated: #161D2B;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-line-strong: rgba(255, 255, 255, 0.14);
+  --color-cobalt: #3B82F6;
+  --color-cobalt-hover: #2563EB;
+}
+
+@layer base {
+  html {
+    background-color: #0B0E14;
+    color: #F1F5F9;
+    font-family: var(--font-sans);
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  *:focus-visible {
+    outline: 2px solid #3B82F6;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.36);
+}
+
+/* Safe JSX Prism token theme (dark obsidian palette) */
+.tok-comment,
+.tok-prolog,
+.tok-doctype,
+.tok-cdata {
+  color: #64748B;
+  font-style: italic;
+}
+
+.tok-punctuation {
+  color: #94A3B8;
+}
+
+.tok-property,
+.tok-tag,
+.tok-constant,
+.tok-symbol,
+.tok-deleted {
+  color: #F472B6;
+}
+
+.tok-boolean,
+.tok-number {
+  color: #FB923C;
+}
+
+.tok-selector,
+.tok-attr-name,
+.tok-string,
+.tok-char,
+.tok-builtin,
+.tok-inserted {
+  color: #6EE7B7;
+}
+
+.tok-operator,
+.tok-entity,
+.tok-url,
+.tok-variable {
+  color: #CBD5E1;
+}
+
+.tok-atrule,
+.tok-attr-value,
+.tok-function,
+.tok-class-name {
+  color: #7DD3FC;
+}
+
+.tok-keyword {
+  color: #C4B5FD;
+}
+
+.tok-regex,
+.tok-important {
+  color: #FCD34D;
+}
+
+/* Editor overlay synchronization */
+.code-editor-layer {
+  font-family: var(--font-mono);
+  font-variant-ligatures: none;
+  tab-size: 2;
+  white-space: pre;
+  word-wrap: normal;
+  overflow-wrap: normal;
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

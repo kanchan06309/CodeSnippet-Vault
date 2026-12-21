@@ -1,0 +1,6 @@
+{
+  "name": "CodeSnippet Vault",
+  "description": "Personal code snippet management platform for developers to save, organize, search, edit, and reuse code snippets with syntax highlighting and PostgreSQL persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
