@@ -4,8 +4,8 @@
   "apiKey": "Your apiKey",
   "authDomain": "Your authDomain",
   "storageBucket": "Your storageBucket",
-  "messagingSenderId": "Your messagingSenderId",
+  "messagingSenderId": "",
   "measurementId": "",
-  "oAuthClientId": "Your oAuthClientId",
+  "oAuthClientId": "",
   "recaptchaSiteKey": ""
 }
